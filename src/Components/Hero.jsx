@@ -13,7 +13,7 @@ function Hero() {
                     <div className="text-left">
                         <p className='text-2xl text-[var(--primary-text)] font-bold'>Protect what's yours</p>
                         <h1 className='font-extrabold text-6xl pt-6 pb-2'>
-                            PEST CONTROL <br />
+                            PEST CONTROLS <br />
                             DOWN TO A SCIENCE
                             <sup className='text-[var(--primary-text)]'>®</sup>
                         </h1>
